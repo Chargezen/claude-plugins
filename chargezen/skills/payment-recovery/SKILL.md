@@ -25,7 +25,7 @@ Optional, if they want: a flow on Payment method problem (`subscription.payment_
 ## 3. Build it as a draft
 
 1. `chargezen.workflows.authoring_options.v1` for triggers, steps, senders, templates, personalization and whether texts can send. Ask who should get the internal alert. A new alert address gets a confirmation email first and receives alerts only after it confirms; tell the person so they watch for it.
-2. `chargezen.workflows.create.v2` with `status: "draft"` and a new `operation_id` for each flow.
+2. `chargezen.workflows.create.v2` with `status: "draft"` and a new `operation_id` for each flow. Give every message step `status: "live"`: a message added without a status is a draft, and people skip it even once the flow is on.
 3. Write each email with `chargezen.email_documents.apply_ops.v1` at the address in `email_documents`: subject under 50 characters, two or three short sentences, one button, unsubscribe link and mailing address.
 4. `chargezen.workflows.preview_email.v2` and `chargezen.workflows.preview_sms.v1`; show the person everything a customer would get, in order, with the timing.
 

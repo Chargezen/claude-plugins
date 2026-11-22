@@ -33,7 +33,7 @@ Order follow-ups to people who haven't agreed to marketing should stay about the
 
 ## 3. Build, check, turn on
 
-1. `chargezen.workflows.create.v2` with `status: "draft"` and a new `operation_id`.
+1. `chargezen.workflows.create.v2` with `status: "draft"` and a new `operation_id`. Give every message step `status: "live"`: a message added without a status is a draft, and people skip it even once the flow is on.
 2. Write each email with `chargezen.email_documents.apply_ops.v1` at its address in `email_documents`, using the trigger's order tokens (`{{ order.name }}`) and `{{ profile.first_name }}` with a fallback.
 3. `chargezen.workflows.preview_email.v2` and `chargezen.workflows.preview_sms.v1` (trigger `shopify.orders.fulfilled`). Show the whole path with its timing.
 4. Only when they say so: `chargezen.workflows.activate.v1`. Orders fulfilled before then don't get it.

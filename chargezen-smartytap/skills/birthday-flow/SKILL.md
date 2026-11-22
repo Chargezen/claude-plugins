@@ -33,6 +33,6 @@ These are marketing messages: only people who agreed to email or texts get them.
 ## 3. Build, check, turn on
 
 1. `chargezen.workflows.authoring_options.v1` for senders, starter designs and personalization; `chargezen.workflows.list.v1` to avoid a second birthday flow.
-2. `chargezen.workflows.create.v2` with `status: "draft"`, the `date_property` setting and a new `operation_id`.
+2. `chargezen.workflows.create.v2` with `status: "draft"`, the `date_property` setting and a new `operation_id`. Give every message step `status: "live"`: a message added without a status is a draft, and people skip it even once the flow is on.
 3. Write the email with `chargezen.email_documents.apply_ops.v1`; check with `chargezen.workflows.preview_email.v2` and `chargezen.workflows.preview_sms.v1` (trigger `smartytap.profile.date_property`).
 4. Show the messages, when they send relative to the date, and how many people have the date today. Only when they say so: `chargezen.workflows.activate.v1`.

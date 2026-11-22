@@ -24,7 +24,7 @@ Follow the `chargezen` skill for how to reach the tools.
 
 1. `chargezen.workflows.authoring_options.v1` for senders, the order tokens (`{{ order.name }}`, `{{ order.total_price }}`, `{{ order.tags }}`) and whether texts can send.
 2. Message `purpose`: `transactional` when it's about this order (a status update, a delay, instructions), `marketing` if it promotes anything. Transactional skips the marketing opt-in; opted-out customers get neither.
-3. `chargezen.workflows.create.v2` with `status: "draft"` and a new `operation_id`. Write each email with `chargezen.email_documents.apply_ops.v1` at its address in `email_documents`.
+3. `chargezen.workflows.create.v2` with `status: "draft"` and a new `operation_id`. Give every message step `status: "live"`: a message added without a status is a draft, and people skip it even once the flow is on. Write each email with `chargezen.email_documents.apply_ops.v1` at its address in `email_documents`.
 4. `chargezen.workflows.preview_email.v2` and `chargezen.workflows.preview_sms.v1` with trigger `shopify.orders.tags_added`.
 
 ## 3. Show and turn on

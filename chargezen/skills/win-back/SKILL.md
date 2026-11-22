@@ -32,7 +32,7 @@ The offer must be real. In an email, give each person their own code: set the co
 ## 3. Build it as a draft
 
 1. `chargezen.workflows.authoring_options.v1` for the trigger, steps, senders, templates, personalization and whether texts can send.
-2. `chargezen.workflows.create.v2` with `status: "draft"` and a new `operation_id`.
+2. `chargezen.workflows.create.v2` with `status: "draft"` and a new `operation_id`. Give every message step `status: "live"`: a message added without a status is a draft, and people skip it even once the flow is on.
 3. Write each email at the address in the result's `email_documents` with `chargezen.email_documents.apply_ops.v1`: subject under 50 characters, short body, one button, unsubscribe link and mailing address.
 4. `chargezen.workflows.preview_email.v2` and `chargezen.workflows.preview_sms.v1`; show the person both, with the timing.
 

@@ -28,7 +28,7 @@ The flow starts for each shopper who asked, on the store's back-in-stock sign-up
 ## 3. Build, check, turn on
 
 1. **Start from the library:** `chargezen.workflows.list_templates.v1`, then `chargezen.workflows.create_from_template.v1` with `template_key` `back_in_stock` and a new `operation_id`: the trigger, an email from the Back in stock starter and a transactional text, as a Draft that sends nothing. Keep that `operation_id` for any retry: a new one makes a second flow.
-2. `chargezen.workflows.get.v1` on the Draft; add the product or stock filters agreed above with `chargezen.workflows.update.v2` from the revision you read, and change the text with `chargezen.workflows.update_messages.v2` if the wording differs.
+2. `chargezen.workflows.get.v1` on the Draft; add the product or stock filters agreed above with `chargezen.workflows.update.v2` from the revision you read, and change the text with `chargezen.workflows.update_messages.v2` if the wording differs. A message step you add needs `status: "live"`: without a status it is a draft, and people skip it even once the flow is on.
 3. Write the email with `chargezen.email_documents.apply_ops.v1` at its address in `email_documents`; check the text with `chargezen.workflows.preview_sms.v1` (trigger `catalog.back_in_stock`), the email with `chargezen.workflows.preview_email.v2` and the flow with `chargezen.workflows.check.v1`.
 4. Show the person both messages and which products they cover, and offer a test of each to them with `chargezen.workflows.send_test.v1` (new `operation_id`; to them only, a test text costs credits like any text).
 5. Only when they say so: `chargezen.workflows.activate.v1`.

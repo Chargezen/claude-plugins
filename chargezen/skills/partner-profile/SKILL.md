@@ -1,6 +1,6 @@
 ---
 name: partner-profile
-description: A read-only deep dive on one Spark! partner in Chargezen — their status, tracked links and discount codes with the commission on each, clicks, orders, sales and commission to date, recent credited orders, refunds and clawbacks, and their payouts — ending with a plain summary and suggestions. Use when they ask how a particular creator or affiliate is doing, before a call with a partner, or when deciding a partner's rate.
+description: A read-only deep dive on one Spark! partner in Chargezen — their status, tracked links and discount codes with the commission on each, clicks, orders, sales and commission to date, recent credited orders, refunds and clawbacks, and their payouts — as a plain summary of the record. It reports what the record holds; it doesn't rate the partner or recommend a decision about them. Use when they ask what a particular creator's or affiliate's record shows, or before a call with a partner.
 argument-hint: "<partner name or email>"
 ---
 
@@ -22,10 +22,10 @@ Lifetime commission leaves out revoked orders; lifetime order counts and sales k
 
 ## 2. Report
 
-- **One-line verdict:** e.g. "Growing: 34 orders in 90 days, up from 12, earning 15% on a tracked link."
+- **One-line summary of the record:** e.g. "34 orders in the last 90 days, 12 in the 90 before, earning 15% on a tracked link."
 - **Numbers:** orders and sales by month for the last three months; clicks to orders (orders ÷ unique clicks) for their lifetime, as a rough conversion.
 - **Links and rates:** each link or code, its commission and customer discount.
 - **Money:** paid to date, waiting, and any open clawback they'll owe from refunds.
-- **Flags:** high refund share, disputed commissions, a negative balance, a link with no commission profile, suspended or pending status.
+- **Status and set-up:** their membership status, and any link with no commission profile.
 
-Suggest one or two things grounded in the numbers, such as a better rate for a fast grower or a check on a partner with many refunds. Rate changes, approval and suspension are done in the Spark! admin's **Partner detail** page (`chargezen.admin_spark_partner_app.guide.v1` with `partner_detail`); say where, never that you'll do it.
+Report the figures as the record holds them. Don't score or label the partner, compare them with other partners, or recommend approving, suspending or changing their rate: that decision is the merchant's. If they ask where such a change is made, it is the Spark! admin's **Partner detail** page (`chargezen.admin_spark_partner_app.guide.v1` with `partner_detail`); say where, never that you'll do it.

@@ -22,6 +22,8 @@ Want every Chargezen product in one connection, plus subscription, campaign, win
 
 Read and reply to inbox conversations on text, email, WhatsApp and chat, assign, tag and close them; set up the channels customers reach you on (storefront chat launcher, texting numbers, email mailboxes and domains, WhatsApp, phone numbers), business hours and handoff alerts; set up and tune the agents that answer your customers; build and edit workspace knowledge, saved replies and website crawls; search past conversations and workspace knowledge and media; look up orders, shipping, stock and sales reports; run loyalty points and rewards.
 
+When Claude has one of your phone lines' agents call a contact or customer, the call opens with the agent saying it is an AI assistant calling for your business, and a voicemail it leaves begins the same way.
+
 ## What's included
 
 | Part | What it does |

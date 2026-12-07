@@ -44,7 +44,7 @@
     },
     {
       "name": "chargezen-spark",
-      "description": "Report on your Spark! creator and affiliate program from Claude: leaderboards and monthly reports, payout prep, commission plans, sale-credit checks, finance reconciliation and program health. Read-only.",
+      "description": "Report on your Spark! creator and affiliate program from Claude: monthly and period reports, payout prep, commission plans, sale-credit checks, finance reconciliation and program health. Read-only.",
       "category": "productivity",
       "source": "./chargezen-spark",
       "homepage": "https://chargezen.com/spark"

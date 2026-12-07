@@ -29,7 +29,7 @@ Then run `/mcp`, choose `chargezen` and sign in. You'll sign in to Chargezen, pi
 | `/payment-recovery` | Builds a flow for failed renewal payments: a kind email and text with a secure link to update the card, plus an alert to your team when retries run out |
 | `/subscribe-and-save <product>` | Sets up delivery options and a subscriber discount for a product, shows you exactly what shoppers will see, and creates it in Shopify on your OK |
 | `/loyalty-review` | Reviews how customers earn and redeem points, tiers, referrals and rewards emails against real activity, recommends up to three changes and makes the ones you approve |
-| `/creator-review [days]` | Read-only: your top creators, what you owe them, whether your balance covers it, refunds that took commission back, and applications waiting on you |
+| `/creator-review [days]` | Read-only: the sales credited to your creators, what you owe them, whether your balance covers it, refunds that took commission back, and applications waiting on you |
 | `/subscription-help <customer> [request]` | Any request about one customer's subscription: skip, pause, resume, reschedule, frequency, quantity, swap, address, discount, card link or cancel. Shows what changes and what the customer is told, then acts on your OK |
 | `/next-order <customer>` | Shows what their upcoming orders hold and changes the next one only: an item's quantity, a one-time add-on, a skipped order brought back, or shipping it now |
 | `/new-subscription <customer> <product>` | Starts a subscription on the customer's saved card from a priced plan, with quantity, first billing date and an optional discount, after you confirm the summary |
@@ -76,13 +76,13 @@ Then run `/mcp`, choose `chargezen` and sign in. You'll sign in to Chargezen, pi
 | `/survey <question>` | Builds a survey (how did you hear about us, NPS, feedback, birthdays) with an optional free gift, puts it live on your OK, sends it and reads the results |
 | `/direct-message <who> <what>` | Writes one person a text or email from your number or mailbox, saving them as a contact if they're new, now or scheduled for later |
 | `/manage-campaign <campaign> <change>` | Pauses, resumes, reschedules, fixes, stops, archives or deletes a scheduled or sending campaign, showing what will still go out |
-| `/partner-report [month or days]` | A shareable monthly or period report: every partner's credited orders, sales and commission ranked and compared with the period before, new partners, refunds and payouts made |
+| `/partner-report [month or days]` | A shareable monthly or period report: credited orders, sales and commission in total and by partner, compared with the period before, new partners, refunds and payouts made |
 | `/payout-prep [partner]` | What each partner is owed, payouts waiting or failed, who's under the minimum, refund deductions, and whether your balance covers it, with where to mark payouts paid |
 | `/commission-plans [profile or partner]` | Every commission profile's rate, customer discount, limits and schedule, who's on it and what it earned, with the gaps worth fixing |
 | `/sale-credit <order, partner or date>` | Did this sale get credited? Which partner, by link or code, the commission, its status, refunds and payout, or the settings that explain a missing credit |
-| `/partner-profile <partner>` | One partner in depth: links and rates, clicks, orders and sales by month, refunds and clawbacks, payouts, with suggestions |
+| `/partner-profile <partner>` | One partner in depth: links and rates, clicks, orders and sales by month, refunds and clawbacks, payouts, as the record holds them |
 | `/partner-finance [month or days]` | Month-end reconciliation: deposits, payouts, fees and adjustments against the recorded balance, flagging anything that doesn't add up |
-| `/partner-health [days]` | Program check: applications waiting, partners with no sales or gone quiet, unusual refund or dispute patterns, set-up gaps and settings worth a second look |
+| `/partner-health [days]` | Program check in totals: applications waiting, how many partners made no sales or went quiet, refunds and disputes, set-up gaps and settings worth a second look |
 | `/spark-help <question>` | How to do something in the Spark! admin, with the exact page and steps, using your real settings |
 | `/failed-payments [retrying or ended]` | Whose renewal payment failed, why, when it's retried and what's at risk, then a secure card-update link to the customers you pick |
 | `/bulk-change <who> <change>` | One change to many subscriptions: push back or skip a product's next orders, pause until a date, change frequency, apply a code or cancel, after one approval for the batch |

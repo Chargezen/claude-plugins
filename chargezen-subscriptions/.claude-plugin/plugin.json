@@ -3,7 +3,7 @@
   "displayName": "Chargezen Subscriptions",
   "version": "0.1.0",
   "license": "MIT",
-  "description": "Run Shopify subscriptions from Claude with Chargezen: find and change customers' subscriptions one at a time or in bulk, chase failed payments with card-update links, set up subscribe-and-save plans, read the subscriber base, new and canceled subscriptions, renewals, invoices and loyalty. Requires a Chargezen workspace with Subscriptions.",
+  "description": "Run Shopify subscriptions from Claude with Chargezen: find and change customers' subscriptions one at a time or in bulk, chase failed payments with card-update links, set up subscribe-and-save plans, read the subscriber base, new and canceled subscriptions, renewals and invoices. Requires a Chargezen workspace with Subscriptions.",
   "author": {
     "name": "Chargezen",
     "email": "hello@chargezen.com"
@@ -15,7 +15,6 @@
     "subscriptions",
     "subscribe-and-save",
     "recurring-orders",
-    "loyalty",
     "ecommerce",
     "dunning"
   ],

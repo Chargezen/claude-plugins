@@ -31,4 +31,4 @@ Optional, if they want: a flow on Payment method problem (`subscription.payment_
 
 ## 4. Turn it on
 
-Only when they say so: `chargezen.workflows.activate.v1` for each flow. Say it starts with the next failed renewal. For a customer whose payment already failed, offer `chargezen.admin_customer_subscriptions.request_payment_method_update.v1`, which emails them a secure link, one customer at a time on their OK.
+Only when they say so: `chargezen.workflows.activate.v1` for each flow. Say it starts with the next failed renewal. For a customer whose payment already failed, offer `chargezen.admin_customer_subscriptions.request_card_update.v1`, which emails them a secure link, one customer at a time on their OK.

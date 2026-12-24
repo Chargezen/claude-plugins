@@ -30,9 +30,9 @@ Before every change, tell the person in one or two lines: what changes, from wha
 | Change how often | `chargezen.admin_customer_subscriptions.update_frequency.v1` | Billing and delivery move together |
 | Change quantity, or remove an item from every order | `chargezen.admin_customer_subscriptions.update_quantity.v1` / `chargezen.admin_customer_subscriptions.remove_item.v1` | For the next order only, use `/next-order` |
 | Swap a product | `chargezen.admin_customer_subscriptions.list_swap_options.v1`, then `chargezen.admin_customer_subscriptions.swap_product.v1` | Show the replacements with price and stock; pass the result back unchanged |
-| New delivery address | `chargezen.admin_customer_subscriptions.update_shipping_address.v1` | Read the full address back first |
+| New delivery address | `chargezen.admin_customer_subscriptions.update_address.v1` | Read the full address back first |
 | Add a discount code | `chargezen.admin_customer_subscriptions.apply_discount.v1` | The code must already exist in Shopify |
-| New card | `chargezen.admin_customer_subscriptions.request_payment_method_update.v1` | Emails the customer a secure link. Never take card details in the chat |
+| New card | `chargezen.admin_customer_subscriptions.request_card_update.v1` | Emails the customer a secure link. Never take card details in the chat |
 | Cancel | `chargezen.admin_customer_subscriptions.cancel.v1` | See below |
 
 ## 3. Before canceling

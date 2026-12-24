@@ -42,6 +42,6 @@ Only the ones they approve, one at a time, reading the definition before you rep
 - rewards: `chargezen.admin_rewards.save_redemption_definition.v1`
 - tiers: `chargezen.admin_rewards.save_tier.v1`
 - referrals: `chargezen.admin_rewards.save_referral_definition.v1`
-- emails: `chargezen.notification_emails.save.v1`, then `chargezen.notification_emails.preview.v1`, and `chargezen.notification_emails.send_test.v1` to them before turning one on
+- emails: `chargezen.notification_emails.save.v1`, then `chargezen.notification_emails.preview.v2`, and `chargezen.notification_emails.send_test.v2` to them before turning one on
 
 If the rewards page needs to show the change, `chargezen.rewards_surfaces.save.v1` the draft, show what changes, and `chargezen.rewards_surfaces.publish.v1` only when they say so. Deleting a definition or tier can't be undone: ask first, every time.

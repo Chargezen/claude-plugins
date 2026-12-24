@@ -29,6 +29,6 @@ Lead with one line: how many are retrying, how many ended, and the price per ord
 
 ## 4. Ask for new cards
 
-Offer to send a card-update link to the customers who need one (ended, expired or declined). Show the list of names and say: **each customer gets an email from Shopify with a secure link to update the card for that subscription**. On a clear yes, `chargezen.admin_customer_subscriptions.request_payment_method_update.v1` for each, one at a time, passing the refs unchanged. If one returns an error (for example, the customer has several cards and must choose one in the subscription widget), note it and carry on. Report who was sent a link and who wasn't, and why. Never ask for or type card details.
+Offer to send a card-update link to the customers who need one (ended, expired or declined). Show the list of names and say: **each customer gets an email from Shopify with a secure link to update the card for that subscription**. On a clear yes, `chargezen.admin_customer_subscriptions.request_card_update.v1` for each, one at a time, passing the refs unchanged. If one returns an error (for example, the customer has several cards and must choose one in the subscription widget), note it and carry on. Report who was sent a link and who wasn't, and why. Never ask for or type card details.
 
 Suggest `/payment-recovery` (full Chargezen plugin) if there's no automatic flow for failed payments yet.

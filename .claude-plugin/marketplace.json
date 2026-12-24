@@ -23,7 +23,7 @@
     },
     {
       "name": "chargezen-subscriptions",
-      "description": "Run Shopify subscriptions from Claude: change customers' subscriptions one by one or in bulk, chase failed payments, set up subscribe-and-save plans, read subscribers, cancellations, invoices and loyalty.",
+      "description": "Run Shopify subscriptions from Claude: change customers' subscriptions one by one or in bulk, chase failed payments, set up subscribe-and-save plans, and read subscribers, cancellations and invoices.",
       "category": "productivity",
       "source": "./chargezen-subscriptions",
       "homepage": "https://chargezen.com/subscriptions"

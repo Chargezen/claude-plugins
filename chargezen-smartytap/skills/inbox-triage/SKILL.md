@@ -34,7 +34,7 @@ Batch the easy ones: when several conversations ask the same thing (often "where
 ## 3. Act only on their OK
 
 - **Send:** `chargezen.inbox.reply.v1` with a new `operation_id` and the approved words exactly. It goes out from the store's number or mailbox and can't be unsent. Texts to someone who opted out aren't sent; tell the person when the result says so.
-- **Subscription requests** (skip, pause, swap, change date or address, update card): on the full Chargezen connection, make the change with the matching subscription tool once the person agrees, then reply confirming what changed. The Concierge and SmartyTap connections have no subscription tools: assign the conversation to a teammate who can make the change, and tell the person why. For a new card, `chargezen.admin_customer_subscriptions.request_payment_method_update.v1` emails the customer a secure link; never ask for card details in the chat.
+- **Subscription requests** (skip, pause, swap, change date or address, update card): on the full Chargezen connection, make the change with the matching subscription tool once the person agrees, then reply confirming what changed. The Concierge and SmartyTap connections have no subscription tools: assign the conversation to a teammate who can make the change, and tell the person why. For a new card, `chargezen.admin_customer_subscriptions.request_card_update.v1` emails the customer a secure link; never ask for card details in the chat.
 - **Hand off:** `chargezen.inbox.assignable_teammates.v1`, then `chargezen.inbox.assign.v1`.
 - **Organize:** `chargezen.inbox.tag.v1`, and `chargezen.inbox.set_status.v1` to close when the customer has what they need, snooze until a date when you're waiting on something, or mark spam.
 

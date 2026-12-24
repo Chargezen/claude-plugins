@@ -1,7 +1,7 @@
 {
   "name": "chargezen-smartytap",
   "displayName": "Chargezen SmartyTap",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "description": "Run SmartyTap email, text and WhatsApp marketing from Claude with Chargezen: campaigns with A/B tests, translations and results, a monthly calendar, welcome, abandoned cart, back-in-stock, thank-you, order-tag and birthday flows with a health check, segments, consent-safe list imports, surveys, brand email templates, WhatsApp templates, texting numbers, one-to-one messages and the inbox. Requires a Chargezen workspace with SmartyTap.",
   "author": {
